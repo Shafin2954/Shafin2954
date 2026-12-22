@@ -24,6 +24,7 @@ Studying Applied Statistics and Data Science at IASDS. On the side, I build full
 |---------|-------------|-------|
 | [**HealthMax**](https://github.com/Shafin2954/HealthMax) | Bangla AI health triage — symptom NER, disease retrieval, DGDA medicine lookup, emergency rule override | Python · FastAPI · NLP |
 | [**bKash Datathon**](https://github.com/Shafin2954/bkash-presents-nsucec-datathon) | Churn prediction on 73M transactions. 0.9852 OOF AUC-ROC. LightGBM + XGBoost + CatBoost + Transformer blend, Polars streaming, SHAP | Python · Polars · PyTorch |
+| [**Night Watch**](https://github.com/Shafin2954/ruetHackathon2k27) | Real-time bank fraud rule engine: turns a risk desk's plain-English rules into exact ones and decides every event. RUET CSE Fest AI Hackathon. [Live demo ↗](https://night-watch-sh54.onrender.com) | Python |
 | [**Diabin**](https://github.com/Shafin2954/diabin) | Early prototype of a glucose & insulin tracker. Planned: glucose prediction with an LSTM+CNN model and food logging from photos | Flutter · Firebase |
 | [**makemore**](https://github.com/Shafin2954/makemore) | Karpathy's char-level LM adapted for Bangla names — bigram + neural net | Python · Jupyter |
 
@@ -32,18 +33,19 @@ Studying Applied Statistics and Data Science at IASDS. On the side, I build full
 | Project | What it does | Stack |
 |---------|-------------|-------|
 | [**Fixeth**](https://github.com/Shafin2954/Fixeth) | Bengali-first LMS: adaptive career tracks, Whisper transcription, Judge0 code execution, bKash & SSLCommerz payments | Next.js 14 · TypeScript · MongoDB · Supabase · Redis |
-| [**learning-deep**](https://github.com/Shafin2954/learning-deep) | ML/DS course where every lesson runs a live, stateful Python kernel in the browser — real imports, GPU support, persistent notebook | Next.js · MDX · Python |
-| [**Trace**](https://github.com/Shafin2954/trace) | Draw a route by hand on a map; it snaps to real roads and trails via Mapbox map-matching. Live distance, GPX export, shareable URL-encoded routes | Next.js 15 · TypeScript · Mapbox GL |
+| [**learning-deep**](https://github.com/Shafin2954/learning-deep) | 23 ML and data science courses with explanations, worked code and an editor that runs Python on your own machine — real imports, GPU support, persistent notebook. [Live site ↗](https://learning-deep.vercel.app) | Next.js · MDX · Python |
+| [**Trace**](https://github.com/Shafin2954/trace) | Draw a route by hand on a map; it snaps to real roads and trails via Mapbox map-matching. Live distance, GPX export, shareable URL-encoded routes. [Live demo ↗](https://trace-route-planner.netlify.app/) | Next.js 16 · TypeScript · Mapbox GL |
+| [**Blueprint**](https://github.com/Shafin2954/blueprint) | Idea-to-action planner on blueprint paper: turn a thought into goals, milestones and the next small step. Runs entirely in the browser. [Live demo ↗](https://shafin2954.github.io/blueprint/) | Next.js · TypeScript |
 | [**Elements**](https://github.com/Shafin2954/elements) | Falling-sand cellular automata — 20 elements, Wireworld electricity, bloom/glow. Zero dependencies. [Live demo ↗](https://shafin2954.github.io/elements/) | Vanilla JS · Canvas |
 
 #### Tools & Experiments
 
 | Project | What it does | Stack |
 |---------|-------------|-------|
-| [**Ambigram Generator**](https://github.com/Shafin2954/ambigram) | Type a word and get a design that reads the same rotated 180°. Glyph-based, deterministic, SVG/PNG export — no backend | TypeScript |
-| [**Live Parade State**](https://github.com/Shafin2954/liveParadeState) | Real-time presence-tracking system for a cadet college — duty cadets update records through a web UI, numbers compute live. Built in 7 days | Flask · Python · Bootstrap · JS |
+| [**Ambigram Generator**](https://github.com/Shafin2954/ambigram) | Type a word and get a design that reads the same rotated 180°. Glyph-based, deterministic, SVG/PNG export — no backend. [Live demo ↗](https://shafin2954.github.io/ambigram/) | TypeScript |
+| **Live Parade State** (private) | Real-time presence-tracking system for a cadet college — duty cadets update records through a web UI, numbers compute live. Built in 7 days | Flask · Python · Bootstrap · JS |
 | [**cppConomy**](https://github.com/Shafin2954/cppConomy) | CLI economic simulator with farmers, workers, owners, and markets. Tweak any macro variable and observe the outcome | C++ |
-| [**SimpleConverter**](https://github.com/Shafin2954/SimpleConverter) | Flutter mobile app — every standard conversion plus a custom formula input widget to build and save your own converters | Flutter · Dart |
+| [**SimpleConverter**](https://github.com/Shafin2954/SimpleConverter) | Flutter mobile app — common unit conversions, BMI, age and grade calculators, plus a custom formula input widget to build and save your own converters. [Try it in the browser ↗](https://shafin2954.github.io/SimpleConverter/) | Flutter · Dart |
 | [**Solid Toolbar Color**](https://github.com/Shafin2954/solid-toolbar-color) | Browser extension to theme the window frame, toolbar, tabs, and address bar any solid color | JS · Browser Extension |
 
 ---
