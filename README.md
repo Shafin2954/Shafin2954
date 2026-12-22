@@ -24,7 +24,7 @@ Studying Applied Statistics and Data Science at IASDS. On the side, I build full
 |---------|-------------|-------|
 | [**HealthMax**](https://github.com/Shafin2954/HealthMax) | Bangla AI health triage — symptom NER, disease retrieval, DGDA medicine lookup, emergency rule override | Python · FastAPI · NLP |
 | [**bKash Datathon**](https://github.com/Shafin2954/bkash-presents-nsucec-datathon) | Churn prediction on 73M transactions. 0.9852 OOF AUC-ROC. LightGBM + XGBoost + CatBoost + Transformer blend, Polars streaming, SHAP | Python · Polars · PyTorch |
-| [**Diabin**](https://github.com/Shafin2954/diabin) | Glucose & insulin tracker with an LSTM+CNN model that adapts to each user's biology. Image-based food logging | Flutter · PyTorch · Firebase |
+| [**Diabin**](https://github.com/Shafin2954/diabin) | Early prototype of a glucose & insulin tracker. Planned: glucose prediction with an LSTM+CNN model and food logging from photos | Flutter · Firebase |
 | [**makemore**](https://github.com/Shafin2954/makemore) | Karpathy's char-level LM adapted for Bangla names — bigram + neural net | Python · Jupyter |
 
 #### Web Apps
